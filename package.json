@@ -32,7 +32,7 @@
     "test:unit": "cross-env NODE_OPTIONS=--no-deprecation vitest run --config ./vitest.config.mts tests/unit"
   },
   "dependencies": {
-    "@dicebear/core": "9.4.3",
+    "@dicebear/core": "11.0.0",
     "@dicebear/open-peeps": "9.4.2",
     "@modelcontextprotocol/sdk": "^1.32.2",
     "@payloadcms/db-postgres": "3.94.1",
